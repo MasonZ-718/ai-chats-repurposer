@@ -1,0 +1,13 @@
+# Your personal persona config — don't commit this if it contains private details
+config/persona.md
+
+# Generated content drops
+content-drop-*.html
+content-drop-*.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
